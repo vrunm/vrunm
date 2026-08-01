@@ -2,7 +2,8 @@
   AI developer focused on building and improving applications powered by Large Language Models (LLMs).                     
                                                                                                                               
 **Open-Source Projects - 
-[AVNLP](https://avnlp.github.io/):**                                                               
+[AVNLP](https://avnlp.github.io/):**    
+- **[Agentic GraphRAG for Medical Diagnosis](https://github.com/avnlp/agentic-med-diag)**: Agentic Graph RAG for Medical diagnosis and Clinical QA. Combines LangGraph-orchestrated multi-hop reasoning with parallel graph, vector, community, and text-to-Cypher retrieval with an agentic plan–research–verify loop for evidence-grounded answers on MedQA, MedXpertQA, MedCaseReasoning and MMLU-Pro. 
 - **[BioThink](https://github.com/avnlp/biothink)**: Self-Reflective reasoning framework for Biomedical Question Answering. 
 - **[LLM-Finetuning](https://github.com/avnlp/llm-finetuning)**: Fine-tuning pipelines for LLMs using SFT and RLHF          
 techniques.                                                                                                                 
